@@ -13,6 +13,8 @@ The whole coding took much more time (~13h) than expected (7h).
 
 ## ???
 
-## ??? (Scrum Master)
+## Daniel Bucher (Scrum Master)
+My main task this sprint was to make sure the setup works and everybody can contribute to the project. So I spent a considerable time supporting my teammates with challenges like testing. I could only finish one issue regarding the firestore / firebase emulator setup and it took me way longer then expected (9 hours instead of 5h). Furthermore, I spent a significant amount of time to merge the disconnected features together to have a working demo at the end (4h instead of 2h). So I definitely can improve my estimates. My planning overall can also be improved, because there were too many user stories planned for this sprint.
 
 ## Overall team
+We did two daily meetings per week, which helped a lot to coordinate between each other and see if someone needs help. We definitely need to improve our output/efficacy. We didn't deliver that many features, because we had to overcome a few obstacles like setup and how to test, this is also reflected in all our time estimates.
