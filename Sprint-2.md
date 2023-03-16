@@ -8,7 +8,8 @@ The whole coding took much more time (~13h) than expected (7h).
 ## John
 I was assigned with creating a tupperware creation screen. For now the user can add photos from the gallery or taken from the camera, add a title and a description and create a tupperware that gets sent to our firebase database. I spent a significant amount of time trying to find good ways of testing and implementing my features. For next sprint my time estimates should be more accurate as I've gotten more used to the framework.
 
-## ???
+## Pau
+I have been in charge of implementing the Maps screen. Even though I had already implemented the Bootcamp activity, I discovered a new library that could be very useful to us: Google Maps Compose Library. However, it has took me so long to discover how to test it (it is a very new library with few documentation and tutorials). What I spent most of my hours has been trying to pass CI with the maps implementation. This made me impossible to finish all my issues (tasks related to the maps). I finally managed to pass the tests and CI and it has already been pushed to main branch. Now that the setup is ready (it took me 14 hours), I will be able to start working in the actual features. Now, everything is going to be more straightforward.
 
 ## ???
 
