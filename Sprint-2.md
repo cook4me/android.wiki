@@ -5,7 +5,8 @@ I finished the implementation & tests of the _**login with email**_ feature. The
 
 The whole coding took much more time (~13h) than expected (7h).
 
-## ???
+## John
+I was assigned with creating a tupperware creation screen. For now the user can add photos from the gallery or taken from the camera, add a title and a description and create a tupperware that gets sent to our firebase database. I spent a significant amount of time trying to find good ways of testing and implementing my features. For next sprint my time estimates should be more accurate as I've gotten more used to the framework.
 
 ## ???
 
