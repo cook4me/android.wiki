@@ -1,5 +1,5 @@
 1. Pitch of Scrum Master (Daniel) 
-2. Demo of Product (All the screens) 
+2. Demo of Product (all the screens) 
 3. Feedback TA's
 - Good and well structured presentation 
 - It's clear what the app does and why to use the app
