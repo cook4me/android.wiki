@@ -13,7 +13,8 @@ I have been in charge of implementing the Maps screen. Even though I had already
 
 ## ???
 
-## ???
+## Nino
+I implemented the profile screen and the profile edit screen. In the profile screen, I added a lazy Gridview to display the images from a user (recipes). On top of that, the user informations are displayed on this screen. The user informations are the following: username, allergies, bio, and user image. In the profile edit screen, I implemented a way to upload a new image and change the other information. This took me overall more time than I estimated. It took me a minimum of 12 h instead of 8. But this is primarily due to some setup issues I needed to fix to pass the CI test. To pass the CI test took me about 4 h. Then I added some more features as first planned as the user edit screen. But overall it was a really good first sprint. Our team collaborated a lot. This helped. The team was also really well managed by our Scrum Master.
 
 ## Daniel Bucher (Scrum Master)
 My main task this sprint was to make sure the setup works and everybody can contribute to the project. So I spent a considerable time supporting my teammates with challenges like testing. I could only finish one issue regarding the firestore / firebase emulator setup and it took me way longer then expected (9 hours instead of 5h). Furthermore, I spent a significant amount of time to merge the disconnected features together to have a working demo at the end (4h instead of 2h). So I definitely can improve my estimates. I like the team spirit so far, everyone is supportive and is trying to help. We should definitely keep that up! 
