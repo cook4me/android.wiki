@@ -1,10 +1,10 @@
-# Summary for sprint 2
+# Summary for sprint 3
 
 ## Haolong
 
 ## John
 
-I implemented the recipe creation form, 
+I implemented a screen to create new recipes and refactored some old code. The user can add images, a recipe title, an ingredients list, cooking instructions, etc... Most of the time was spent resolving issues with CI and on creating a text field that automatically formats input as bullet points (or enumerated list). Overall I am a little dissapointed with my output, I hope It will get better after the midterm wave.
 
 ## Pau
 
