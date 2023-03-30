@@ -8,6 +8,8 @@ I implemented the recipe creation form,
 
 ## Pau
 
+I have been working with the map again. During this week I implemented buttons to center the map at EPFL and UNIL and created the view in such a way that one can pass as a argument a list of events so they are displayed in the map as markers. Also, the user can click the marker and some extra information is displayed and a button appears to navigate to the event screen (the navigation is not still implemented). Coding this part has not been hard but testing it has been a headache. Again, it is very difficult to test elements inside a map (like markers) so I had to use some workarounds. Not everything is been tests but I managed to achieve more than 80% coverage. I also spent some hours starting the tasks for the following week, showing the user's location. This was intended to be done this week but with the trouble of the other tasks I did not have time. I also have realized that is bit trickier than expected because I need to deal with user's permissions. So this is a new issue I will be working on next week. I already added to the sprint tasks for next week. Overall, I am satisfied with the work for this sprint.
+
 ## Dayan
 
 ## Nino (Scrum Master)
