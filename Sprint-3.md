@@ -12,6 +12,8 @@ I have been working with the map again. During this week I implemented buttons t
 
 ## Dayan
 
+I first worked on refactoring the code of my pull requests. Afterwards, I took care of making the the event creation now stores the event in the Firebase if the event is valid. The whole process took me more time than planned, since I had problem with the emulator of my android studio and then issues with the Firebase for local testing, now the tools are working so for next sprints it should go more smoothly. 
+
 ## Nino (Scrum Master)
 
 
