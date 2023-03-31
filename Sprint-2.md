@@ -1,4 +1,4 @@
-# Summary for sprint 3
+# Summary for sprint 2
 
 ## Haolong
 I implemented the stay signed-in feature and a screen to display the details of an event. Also, I did some work with Nino together around the sign-up feature. My part of this sprint was straightforward and I didn't run into much trouble. The estimation at the beginning of this sprint is a bit too much but I managed to finish 14 hours of work. The whole authentication part is almost done (hopefully!) and I should able to hop on to other features in the near future.
