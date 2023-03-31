@@ -18,7 +18,7 @@ I first worked on refactoring the code of my pull requests. Afterwards, I took c
 
 
 ## Daniel Bucher
-This sprint I was busy with getting some roadblocks out of the way. I fixed some timing issues and a race condition in the maps tests. They were causing the CI randomly failing. Afterwards I spent too much time (~8h instead of 5h) with the refactoring, figuring out a good way to handle state for the forms. It was important to do this at this point, otherwise we have more technical debt later. Due to these two issues, I didn't have much time to work on the tupperware swipe feature, which will be my main priority for the next sprint. I also spend some time helping the team with their issues. I still can improve my time estimates, but I'm overall very happy to see the general progress.
+This sprint I was busy with getting some roadblocks out of the way. I fixed some timing issues and a race condition in the maps tests. They were causing the CI randomly failing. Afterwards I spent too much time (~8h instead of 5h) with the refactoring, figuring out a good way to handle state for the forms. It was important to do this at this point, otherwise we have more technical debt later. Due to these two issues, I didn't have much time to work on the tupperware swipe feature, which will be my main priority for the next sprint. I also spend some time helping the team with their issues. I still can improve my time estimates, but I'm overall very happy to see the teams' general progress.
 
 ## Overall team
 
