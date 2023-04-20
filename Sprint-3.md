@@ -6,14 +6,14 @@ In this sprint I worked on the log out, display loggedin user info, display actu
 
 
 
-## Pau
+## Pau (Scrum Master)
 
 
 
 ## Dayan
 
 
-## Nino (Scrum Master)
+## Nino 
 
 
 ## Daniel Bucher
