@@ -21,3 +21,4 @@ During the second part of the sprint I focused on the flow of the app together w
 
 
 ## Overall team
+During this sprint teamwork has been important because we have worked on the navigation within the app and therefore we had to coordinate the work that we had done each one of us on our own. It has been a busy sprint due to the mid-term and the Easter break but, even so, we have been able to carry out the two weekly meetings normally. Overall, the result presented is good and we are satisfied with the progress we have made.
