@@ -15,6 +15,7 @@ During the second part of the sprint I focused on the flow of the app together w
 
 
 ## Nino
+During this sprint i worked on the singUpFlow. The signUp is now working with adding the userInformation. There are still some things that need to be improved like to to check that there can not be two users with the same username or that it is not possible to sign up with the same mail. I although refactored the signUp screen and the AddProfileInformation screen. I had to redo the testing for editProfileScreen and for the ProfileScreen. Therefore this issue took for time that expected. 
 
 
 ## Daniel Bucher
