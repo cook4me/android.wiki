@@ -12,7 +12,7 @@ During the second part of the sprint, I focused on the flow of the app together 
 
 
 ## Dayan
-
+I worked on a reddit like feed with recipes, where we can see all recipes and upvote/downvote them. I implemented the visual and the communication with the database for it. For now, there are still some minor missing functionalities for the feed (such as to remember what a specific user has upvoted when leaving the screen, to avoid a single user keep upvoting / downvoting a recipe).
 
 ## Nino
 During this sprint, I worked on the singUpFlow. The signUp flow is now working. It consists of two screens, one for adding the user information (username, allergies, favorite dish, etc) and one for adding the signup information (email, password). There are still some things that need to be improved, like checking that there can be no two users with the same username, or that it is not possible to sign up with the same mail. I refactored the signUp screen and the AddProfileInformation screen. This refactoring was needed to make the two screens consistent with the other screens of the app. Due to the previous, I had to redo the testing for editProfileScreen and for the ProfileScreen. Therefore this issue took more time than expected. In this sprint, I reviewed the navigation and the recipe feed. Bought PR were really good. I think this sprint the scrum master did a really good job of organizing the team. Overall it was a really satisfying sprint even if I could not finish bough of my issues. The refactoring allowed me to add a sneak bar to my screens and helped me to improve my understanding of the code.    
