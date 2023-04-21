@@ -1,5 +1,5 @@
-#Cook4Me App
+# Cook4Me App
 
-Imagine yourself your an EPFL student in an exam period. To have more time to learn you cook once in a week for the whole week. But eating a whole week the same meal is boring. Here comes our COOK4ME app to rescue. We are connecting people with Tupperware's together and let them exchange their food.
+Jenny is a foodie and a student at EPFL. She loves to try out new cuisines. Jenny wants to learn about asia food. She heard about the Cook4Me app and logs in. There she creates a new event that will be displayed on the map. This event will be jointed by other food enthusiasts. Therefore they can share the love for food with the others?
 
-Our app offers the possibility to connect with people, chat with them and meet. You can even organize dinner parties or a cook off. The app supports the exchange of tupperwares, hosting dinner parties or see new recipes in a feed
+Excited about a new recipe Jenny learn on the event she created. She wants to share the recipe with other and know what the others think about it. Therefore she goes on the Cook4Me app and shares the recipe. The recipe is really good therefore the other users upvote the recipe and it become one of the trendiest.
