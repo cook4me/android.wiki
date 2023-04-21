@@ -3,7 +3,7 @@
 In this sprint I worked on the log out, display loggedin user info, display actual event from firestore and chat. I was able to finish everything except for the chat (which actually was not intended to be finished as planned last sprint). For the chat, I found a service to do it, and managed to create a screen with this service, but it's just a starter.
 
 ## John
-
+This sprint I worked on the flow of the app with Pau. For now we have a bottom bar, and a button on each screen to go to navigate to subfeatures such as recipe creation etc... For next sprint, navigation definitely needs to be polished as it ended being a little rushed. The main struggles were actually merging the code and some obscure Firebase permission errors that popped up.
 
 ## Pau (Scrum Master)
 During this sprint, I worked on the permission manager to be able to manage the permissions that we should require to the android user (for example, its location to show it on the map, the camera to take a picture of the tupper, etc.). I had to create a status provider for production and another one for tests because the permissions cannot be changed during the test execution. This part took me a lot of time. Thanks to this implementation adding a permission handler is very easy and so adding the user's position on the map was very easy.
