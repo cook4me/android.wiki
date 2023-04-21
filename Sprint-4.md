@@ -15,7 +15,7 @@ During the second part of the sprint I focused on the flow of the app together w
 
 
 ## Nino
-During this sprint i worked on the singUpFlow. The signUp is now working with adding the userInformation. There are still some things that need to be improved like to to check that there can not be two users with the same username or that it is not possible to sign up with the same mail. I although refactored the signUp screen and the AddProfileInformation screen. I had to redo the testing for editProfileScreen and for the ProfileScreen. Therefore this issue took for time that expected. 
+During this sprint, I worked on the singUpFlow. The signUp flow is now working. It consists of two screens, one for adding the user information (username, allergies, favorite dish, etc) and one for adding the signup information (email, password). There are still some things that need to be improved, like checking that there can be no two users with the same username, or that it is not possible to sign up with the same mail. I refactored the signUp screen and the AddProfileInformation screen. This refactoring was needed to make the two screens consistent with the other screens of the app. Due to the previous, I had to redo the testing for editProfileScreen and for the ProfileScreen. Therefore this issue took more time than expected. In this sprint, I reviewed the navigation and the recipe feed. Bought PR were really good. I think this sprint the scrum master did a really good job of organizing the team. Overall it was a really satisfying sprint even if I could not finish bough of my issues. The refactoring allowed me to add a sneak bar to my screens and helped me to improve my understanding of the code.    
 
 
 ## Daniel Bucher
