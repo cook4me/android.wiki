@@ -6,9 +6,9 @@ In this sprint I worked on the log out, display loggedin user info, display actu
 
 
 ## Pau (Scrum Master)
-During this sprint I worked on the permission manager to be able to manage the permissions that we should require to the android user (for example, its location to show it on the map, the camera to take a picture of the tupper, etc.). I had to create a status provider for production and another one for tests because the permissions cannot be changed during the test execution. This part took me a lot of time. Thanks to this implementation adding a permission handler is very easy and so adding the user's position on the map was very easy. 
+During this sprint, I worked on the permission manager to be able to manage the permissions that we should require to the android user (for example, its location to show it on the map, the camera to take a picture of the tupper, etc.). I had to create a status provider for production and another one for tests because the permissions cannot be changed during the test execution. This part took me a lot of time. Thanks to this implementation adding a permission handler is very easy and so adding the user's position on the map was very easy.
 
-During the second part of the sprint I focused on the flow of the app together with John. I added routing between screens in order to present the user stories in a more fluid way and make the app more intuitive and usable. There is still a lot of work to be done on the inter-screen communication.
+During the second part of the sprint, I focused on the flow of the app together with John. I added routing between screens in order to present the user stories in a more fluid way and make the app more intuitive and usable. There is still a lot of work to be done on inter-screen communication.
 
 
 ## Dayan
