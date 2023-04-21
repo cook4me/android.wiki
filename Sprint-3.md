@@ -1,26 +1,23 @@
-# Summary for sprint 4
+# Summary for sprint 3
 ## Haolong
-In this sprint I worked on the log out, display loggedin user info, display actual event from firestore and chat. I was able to finish everything except for the chat (which actually was not intended to be finished as planned last sprint). For the chat, I found a service to do it, and managed to create a screen with this service, but it's just a starter.
+I implemented the stay signed-in feature and a screen to display the details of an event. Also, I did some work with Nino together around the sign-up feature. My part of this sprint was straightforward and I didn't run into much trouble. The estimation at the beginning of this sprint is a bit too much but I managed to finish 14 hours of work. The whole authentication part is almost done (hopefully!) and I should able to hop on to other features in the near future.
 
 ## John
 
+I implemented a screen to create new recipes and refactored some old code. The user can add images, a recipe title, an ingredients list, cooking instructions, etc... Most of the time was spent resolving issues with CI and creating a text field that automatically formats input as bullet points (or enumerated list). Overall I am a little disappointed with my output, I hope It will get better after the midterm wave.
 
-## Pau (Scrum Master)
-During this sprint I worked on the permission manager to be able to manage the permissions that we should require to the android user (for example, its location to show it on the map, the camera to take a picture of the tupper, etc.). I had to create a status provider for production and another one for tests because the permissions cannot be changed during the test execution. This part took me a lot of time. Thanks to this implementation adding a permission handler is very easy and so adding the user's position on the map was very easy. 
+## Pau
 
-During the second part of the sprint I focused on the flow of the app together with John. I added routing between screens in order to present the user stories in a more fluid way and make the app more intuitive and usable. There is still a lot of work to be done on the inter-screen communication.
-
+I have been working with the map again. During this week I implemented buttons to center the map at EPFL and UNIL and created the view in such a way that one can pass as an argument a list of events so they are displayed on the map as markers. Also, the user can click the marker, and some extra information is displayed and a button appears to navigate to the event screen (the navigation is not still implemented). Coding this part has not been hard but testing it has been a headache. Again, it is very difficult to test elements inside a map (like markers) so I had to use some workarounds. Not everything is been tested but I managed to achieve more than 80% coverage. I also spent some hours starting the tasks for the following week, showing the user's location. This was intended to be done this week but with the trouble of the other tasks I did not have time. I also have realized that is a bit trickier than expected because I need to deal with user permissions. So this is a new issue I will be working on next week. I already added to the sprint tasks for next week. Overall, I am satisfied with the work for this sprint.
 
 ## Dayan
+I first worked on refactoring the code of my pull requests. Afterward, I took care of making the event creation store the event in the Firebase if the event is valid. The whole process took me more time than planned, since I had a problem with the emulator of my android studio and then issues with the Firebase for local testing, now the tools are working so for the next sprints it should go more smoothly. 
 
-
-## Nino
-During this sprint i worked on the singUpFlow. The signUp is now working with adding the userInformation. There are still some things that need to be improved like to to check that there can not be two users with the same username or that it is not possible to sign up with the same mail. I although refactored the signUp screen and the AddProfileInformation screen. I had to redo the testing for editProfileScreen and for the ProfileScreen. Therefore this issue took for time that expected. 
-
+## Nino (Scrum Master)
+During this sprint, I implemented a repository to store the profile information on the firestore. I created a viewModel to access the repository and load the profile information. Furthermore, I created a mockSignUp screen and a copy of the profile edit screen. These two screens will be used to sign up a user. As Scrum Master, I created the issues for the next sprint with the team and assigned the issues. I was in charge to keep the Scrum board clean. 
 
 ## Daniel Bucher
-Unfortunately, I had to deal with a family issue during this sprint and couldn't get any work (except one small pull request review) done. I am grateful for the support and understanding of team. I am also quite proud of them, how much they achieved without my involvement.  
+During this sprint, I was busy getting some roadblocks out of the way. I fixed some timing issues and a race condition in the maps tests. They were causing the CI randomly failing. Afterward, I spent too much time (~8h instead of 5h) with the refactoring, figuring out a good way to handle the state for the forms. It was important to do this at this point, otherwise, we have more technical debt later. Due to these two issues, I didn't have much time to work on the Tupperware swipe feature, which will be my main priority for the next sprint. I also spent some time helping the team with their issues. I still can improve my time estimates, but I'm overall very happy to see the teams' general progress.
 
 ## Overall team
-During this sprint teamwork has been important because we have worked on the navigation within the app and therefore we had to coordinate the work that we had done each one of us on our own. It has been a busy sprint due to the mid-term and the Easter break but, even so, we have been able to carry out the two weekly meetings normally. Overall, the result presented is good and we are satisfied with the progress we have made.
- 
+We made good progress. Each member accomplished their major tasks. We grew together as a team. This helped with collaboration and efficacy. Everybody has to improve still on their time estimation skills, however, this is a skill that comes with experience. The team is on track. Let's keep up the good work. 
