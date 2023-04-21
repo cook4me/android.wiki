@@ -19,7 +19,7 @@ During this sprint i worked on the singUpFlow. The signUp is now working with ad
 
 
 ## Daniel Bucher
-
+Unfortunately, I had to deal with a family issue during this sprint and couldn't get any work (except one small pull request review) done. I am grateful for the support and understanding of team. I am also quite proud of them how much they achieved without my involvement.  
 
 ## Overall team
 During this sprint teamwork has been important because we have worked on the navigation within the app and therefore we had to coordinate the work that we had done each one of us on our own. It has been a busy sprint due to the mid-term and the Easter break but, even so, we have been able to carry out the two weekly meetings normally. Overall, the result presented is good and we are satisfied with the progress we have made.
