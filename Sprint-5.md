@@ -5,7 +5,7 @@ HAHAHAHAH
 ## John
 
 
-## Pau (Scrum Master)
+## Pau
 
 
 ## Dayan
