@@ -22,3 +22,7 @@ Scrum master is a completely new experience to me, during this sprint I had to d
 
 
 ## Overall team
+
+In this sprint we worked on and solved some serious and hard tasks, including chat, image storage, storage & retriving of data from cloud database. Apart from those tough features, we also focused on polishing the app even closer to the production level: we finished the logic of navigation between screens, figuring out app flows, getting rid of development screens, etc. Now the app is better than ever before, and almost ready to use.
+
+As we more and more get to know each others' part, teamwork are smoother than before. We put trust on each other's code in that it is bound to work, and start work on that basis, this greatly boosted efficiency.
