@@ -10,4 +10,4 @@ Wanna share your fantastic recipe? We have a place for you.
 
 Need a foodie gathering? Hit the map, start a chat, create of join a good time!
 
-To unlock all these, just use our app, fun is all yours!
+To unlock all these, just use our app, food and fun are all yours!
