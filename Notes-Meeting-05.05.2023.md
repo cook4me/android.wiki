@@ -19,3 +19,4 @@ Destabilization:
 - We should use Destabilization tag.
 - We should work on it all together but it is not extremely necessary that we all participate.
 - the feature MUST be finished by the next sprint!!!
+- It must be a completely new feature (no mix of existent features)
