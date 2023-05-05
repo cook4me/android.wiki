@@ -9,7 +9,7 @@ Scrum master is a completely new experience to me, during this sprint I had to d
 During this sprint I implemented recipe storage, the more drop-down menu for the bottom bar, and refactored navigation (this pull request is still not completely finished). Overall I'd say this sprint went pretty smoothly (apart from the usual merging pains). 
 
 ## Pau
-
+During the sprint I have working in populating the map with actual events from firestore. I also added the connection between events shown in map and its detailed screen. I have spent more than 14 hours because I had never used mock firestore emulator before and I run into a lot of trouble. However, I managed to finish what needed to be done for this sprint. As usual with tasks related to map, not a high test coverage has been achieved. Overall, I am happy with the result of this sprint.
 
 ## Dayan
 
