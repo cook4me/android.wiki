@@ -23,7 +23,7 @@ In addition to bug fixes, I successfully implemented the functionality for stori
 Despite the setbacks experienced during this sprint, I have learned valuable lessons on time management, thorough testing, and the importance of delivering high-quality code. Moving forward, I try to apply these lessons to future sprints, ensuring a more efficient development process.
 
 ## Daniel Bucher
-During this sprint I implemented the storage of the tupperware data with Firebase Cloud Storage. I needed to debug a lot, because the error messages / behaviour of Cloud Storage wasn't that evident all the time. For that I'm very thankful for the rubber duck debugging session with Haolong and Alexandre. Additionally, I also implemented the Swipe Screen, which I'm quite proud of and did some smaller tasks on the side. I stayed more or less in the estimates.
+During this sprint I implemented the storage of the tupperware data with Firebase Cloud Storage. I needed to debug a lot, because the error messages / behaviour of Cloud Storage wasn't that evident all the time. For that I'm very thankful for the rubber duck debugging session with Haolong and Alexandre. Additionally, I also implemented the Swipe Screen, which I'm quite proud of and did some smaller tasks on the side. The estimates were more or less accurate.
 
 ## Overall team
 
