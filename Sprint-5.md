@@ -6,7 +6,7 @@ Scrum master is a completely new experience to me, during this sprint I had to d
 
 
 ## John
-
+During this sprint I implemented recipe storage, the more drop-down menu for the bottom bar, and refactored navigation (this pull request is still not completely finished). Overall I'd say this sprint went pretty smoothly (apart from the usual merging pains). 
 
 ## Pau
 
