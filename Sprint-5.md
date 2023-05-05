@@ -15,8 +15,12 @@ Scrum master is a completely new experience to me, during this sprint I had to d
 
 
 ## Nino
-  
 
+During this sprint, my primary focus was on rectifying a few critical bugs, including the profile loading issue, the sign-up error, and race-conditions in the test suite. These errors had been introduced by me during the previous sprint as I was pressed for time. Consequently, I dedicated a lot of time these problems and ensuring the app functions smoothly.
+
+In addition to bug fixes, I successfully implemented the functionality for storing profile images in Firebase. This enhancement further enriches the user experience, allowing them to personalize their accounts with a unique image. However, I must admit that the time invested in this task exceeded my initial estimate.
+
+Despite the setbacks experienced during this sprint, I have learned valuable lessons on time management, thorough testing, and the importance of delivering high-quality code. Moving forward, I try to apply these lessons to future sprints, ensuring a more efficient development process.
 
 ## Daniel Bucher
 
