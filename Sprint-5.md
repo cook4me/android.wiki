@@ -17,6 +17,7 @@ For this sprint, I focused on fixing small functionalities that were missing on 
 - Link this screen with the recipe feed (so when clicking on the feed it shows the recipe)
 - Keep in memory the votes of the user (and at the same occasion block non logged in user to vote in the feed)
 - Add timestamp to the recipe, to let user how they want to order the recipes in the feed (by creation time or note)
+
 I also tried to fix the bug with the layout not correctly updating in the feed when clicking on the buttons. I still haven't managed to do it, but I have found a similar issue in stack overflow, so I am gonna try to test it next sprint. Except for this last tasks, the rest went pretty smoothly on my side this sprint.
 
 ## Nino
