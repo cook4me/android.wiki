@@ -1,5 +1,8 @@
 # Summary for sprint 6
 ## Haolong
+This sprint I worked on the destabilization task. Mine was dealing with the basics: the challenge data class, the storage of challenge in firestore, the challenge service interacting with the firestore. I wrote a lot of comments in the code for convenience of use. Apart from the destabilization task I also implemented the logistics for starting a chat between two users, mainly to allow for the matching tups logic.
+
+Generally the sprint was a smooth one, I was able to work fluently with my teammates.
 
 ## John
 
