@@ -14,6 +14,8 @@ For this sprint, I focused on implementing the offline mode of the app. For the 
 
 ## Nino
 
+I this sprint I created a Voting screen, Ranking screen and a detail tupperware view. Then I created two wrapper screens to the voting and ranking. These are responsible for the display logic and providing the data from the logic. As we said we should not use viewmodel anymore. It took me the time i estimated, but i was not able to finish testing for the wrapper screens. 
+
 ## Daniel Bucher
 
 ## Overall team
