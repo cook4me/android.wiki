@@ -5,6 +5,7 @@ This sprint I worked on the destabilization task. Mine was dealing with the basi
 Generally the sprint was a smooth one, I was able to work fluently with my teammates.
 
 ## John
+For this sprint, I implemented a challenge feed screen from which users can create, browse, search, and filter through challenges. The hardest part of this was merging everyone's features together and due to bad organization on my part I haven't been able to fully test my feature. 
 
 ## Pau
 
