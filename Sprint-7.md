@@ -12,7 +12,12 @@ This sprint has consisted of closing pending tasks pending during the rest of th
 
 
 ## Dayan
-
+For this sprint, I have worked on lots of small bugs / feature:
+- make the offline mode consistent with other features
+- show to the user that he's offline
+- make the data fetching faster when offline
+- redesign the UI
+- fix the permission tests
 
 ## Nino
 
