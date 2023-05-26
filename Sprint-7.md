@@ -5,6 +5,7 @@ This sprint I worked on polishing the chat and the features related to chat, now
 I also helped with other tasks, everything was good.
 
 ## John (Scrum master)
+This sprint was pretty hectic with all the last minute changes. I refactored the recipe feed's UI and the forms so that they give more feedback to the user and have a more unified look. There were also a lot of last minute bug fixes. Overall I am pretty happy with what we achieved, improving the UI really did wonders. 
 
 
 ## Pau
@@ -28,3 +29,5 @@ As I am in charge of making the video and the presentation, This sprint I did no
 This sprint was really intense, because it was the week of the deadline. I started with fixing our failing test suite. I tried to find the root cause, but in the end I ended up going through each test case and checking for potential problems. Unfortunately, I found plenty of them. We had multiple lines, which were causing race conditions on the CI (which explains the flaky behaviour) and some other issues. Going through the test cases was as good opportunity to restructure and refactor the project. With this, it took me instead of 10h estimate 14h in total. I added placeholder screens, added the sign up flow back, choose a color palette and discussed it with the team and included our new logo. I also supported the team quite a bit. E.g Together with Haolong I figured out a way to include the user avatar in the chat feature. I'm quite proud of the end product and the team, which made this happen!
 
 ## Overall team
+This sprint was all about final touches, rethinking the UI, adding some quality of life changes and fixing old bugs, fixing new bugs. The team really pulled their weight this sprint. In one week, we managed to do as much as in other sprints even though we all had other course deadlines coming up (the code reviews might have suffered because of how quickly we had to move)
+So in conclusion, I am realy proud of what our team managed to do ❤️ and how the UI changes really helped with our app's appeal.
