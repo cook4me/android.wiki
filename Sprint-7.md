@@ -16,8 +16,10 @@ For this sprint, I have worked on lots of small bugs / feature:
 - make the offline mode consistent with other features
 - show to the user that he's offline
 - make the data fetching faster when offline
-- redesign the UI
+- redesign the UI of the profile
 - fix the permission tests
+
+Some of this fixes took more time then planned, as understanding why the bug happened took some time, overall I am very happy with the final state of our app and our code.
 
 ## Nino
 
