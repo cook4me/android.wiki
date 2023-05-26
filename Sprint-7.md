@@ -1,6 +1,8 @@
 # Summary for sprint 7
 ## Haolong
+This sprint I worked on polishing the chat and the features related to chat, now the chat feature is nicely working and nothing is wrong.
 
+I also helped with other tasks, everything was good.
 
 ## John (Scrum master)
 
