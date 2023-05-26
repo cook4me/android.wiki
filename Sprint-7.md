@@ -6,6 +6,7 @@
 
 
 ## Pau
+This sprint has consisted of closing pending tasks pending during the rest of the semester. Most of my time has been dedicated to improve the look of the map. The permissions screen was also very ugly and I made it prettier. Also, as part of smaller fixes: I fixed a navigation bug to the detailed events screen, deleted buttons that were not useful and added the permissions request in create receiver to be able to use the user's camera. Overall, I am very happy with the work of the whole team and the app we have achieved. This was the last sprint and I am very proud of our result.
 
 
 ## Dayan
